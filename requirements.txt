@@ -1,0 +1,8 @@
+# Core dependencies
+arxiv>=2.1.0
+
+# Optional: LLM-powered notes and analysis (set OPENAI_API_KEY env var to enable)
+openai>=1.0.0
+
+# HTTP (used transitively by arxiv)
+requests>=2.31.0
